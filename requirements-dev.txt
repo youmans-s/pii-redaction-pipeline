@@ -1,1 +1,4 @@
 pytest>=8
+# boto3 is already built into the Lambda Python runtime; it's needed here only for local tests.
+boto3
+moto[s3,dynamodb,sns,sqs]>=5
